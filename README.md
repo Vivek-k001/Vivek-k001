@@ -7,10 +7,10 @@ automation with modern developer tools.
 
 <p align="center">
   <a href="https://vivek-k001.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Official_Portfolio-vivek--k001.github.io-00C7B7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/vivek-k-b098a732a" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Vivek_K-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
   </a>
 </p>
 
