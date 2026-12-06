@@ -22,13 +22,14 @@ automation with modern developer tools.
 
 ### My Skills and technologies 💻 :
 
-* **Flutter Developer** – 1 year (Cyra Learnings)
-* **Frontend Web Development** – 2 years (Self), 5 months (TaLim Platform)
-* **MERN Stack Development** – Self
-* **Desktop App Development** – Electron
-* **Backend Development** – Node.js, Express & Firebase
-* **Video & Photo Editing** – 5 years (Self)
-* **Languages**: Python, C, Java, Dart, JavaScript
+<ul>
+  <li><b>Development:</b> MERN , Flutter</li>
+  <li><b>Backend:</b> Node.js, Express.js, Firebase</li>
+  <li><b>Automation:</b> n8n , node</li>
+  <li><b>Marketing:</b> SEO, AEO, GEO</li>
+  <li><b>Creative:</b> Video Editing, Photo Editing</li>
+  <li><b>Languages:</b> JavaScript, Dart, React , Python, Java, C</li>
+</ul>
 
 <h2 align="center">🛠 Tech Stack</h2>
 
@@ -52,35 +53,18 @@ automation with modern developer tools.
 
 </div>
 
-### 📈 Contribution Activity:
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Vivek-k001\&theme=react-dark)
-
 ![snake gif](https://github.com/Vivek-k001/Vivek-k001/blob/output/github-snake-dark.svg)
 
 <!--![GitHub Contributions](https://ghchart.rshah.org/Vivek-k001?theme=dark) -->
-
-### 🏆 GitHub Trophies:
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=Vivek-k001\&theme=radical\&no-frame=false\&no-bg=false\&margin-w=4)
 
 ###  Widgets:
 
 * **👁**
   ![Views](https://komarev.com/ghpvc/?username=Vivek-k001\&color=blue)
 
-### 🔝 Top Contributed Repositories:
-
-![Top Repos](https://github-contributor-stats.vercel.app/api?username=Vivek-k001&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
 
 ## 📬 Connect With Me
 
-<p align="left">
-  <a href="https://vivek-k001.github.io" target="_blank" title="Official Portfolio">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-vivek--k001.github.io-00C7B7?style=for-the-badge" height="40" />
-  </a>
-  &nbsp;
   <a href="mailto:vk3699010@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" height="40" />
   </a>
