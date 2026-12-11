@@ -49,7 +49,7 @@ automation with modern developer tools.
 
 ### My GitHub Streak
 
-<img src="https://streak-stats.demolab.com/?user=Vivek-k001&theme=dark&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=Vivek-k001&theme=dark&hide_border=true&timezone=Asia%2FKolkata&v=2" alt="GitHub Streak" />
 
 </div>
 
